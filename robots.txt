@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nareshe8309116808-hue.github.io/trendhive/sitemap.xml
