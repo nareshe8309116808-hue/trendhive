@@ -17,4 +17,4 @@ function renderVideos(){document.getElementById('videoGrid').innerHTML=videos.ma
 renderProducts();renderVideos();
 document.querySelectorAll('[data-category]').forEach(button=>button.addEventListener('click',()=>{const category=button.dataset.category;document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('active',b.dataset.category===category&&b.classList.contains('category')));renderProducts(category)}));
 document.querySelectorAll('.filter-tabs button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter-tabs button').forEach(b=>b.classList.remove('active'));button.classList.add('active');renderProducts(button.dataset.category)}));
-document.getElementById('newsletterForm').addEventListener('submit',e=>{e.prevent();e.currentTarget.innerHTML='<p style="margin:10px 18px;color:#1d5a42;font-weight:700">You’re on the list — welcome to the hive!</p>'});
+document.getElementById('newsletterForm').addEventListener('submit',e=>{e.preventDefault();e.currentTarget.innerHTML='<p style="margin:10px 18px;color:#1d5a42;font-weight:700">You’re on the list — welcome to the hive!</p>'});
