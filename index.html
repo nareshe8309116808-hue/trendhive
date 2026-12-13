@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TrendHive — Trending Products & Smart Finds</title>
+  <meta name="description" content="Discover trending products, smart gadgets, viral finds, and affiliate deals picked for everyday life.">
+  <meta name="keywords" content="trending products, viral finds, affiliate deals, smart gadgets, online shopping">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="TrendHive — Trending Products & Smart Finds">
+  <meta property="og:description" content="Fresh trending products, useful gadgets, and must-have deals.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"TrendHive","url":"https://nareshe8309116808-hue.github.io/trendhive/","description":"Curated trending products and affiliate deals."}
+  </script>
+</head>
+<body>
+  <header class="nav-shell">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="TrendHive home"><span class="brand-mark">T</span><span>TrendHive</span></a>
+      <div class="nav-links">
+        <a href="#shop">Trending</a><a href="#categories">Categories</a><a href="#videos">Videos</a>
+      </div>
+      <a class="nav-cta" href="#shop">Explore finds <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Curated for you</p>
+        <h1>Discover the finds<br>everyone will <em>want.</em></h1>
+        <p class="hero-lead">Fresh gadgets, viral essentials, and everyday upgrades—handpicked to make life simpler and more exciting.</p>
+        <div class="hero-actions"><a class="button primary" href="#shop">Shop trending <span>→</span></a><a class="text-link" href="#videos">Watch what’s trending <span>▶</span></a></div>
+        <div class="social-proof"><div class="avatars"><span>A</span><span>M</span><span>S</span><span>J</span></div><p><strong>Fresh finds every week</strong><br>Community-loved picks</p></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+        <div class="hero-card main-card"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900&auto=format&fit=crop" alt="Premium wireless headphones"><div class="card-label"><span>Most loved</span><strong>Smart essentials</strong></div></div>
+        <div class="floating-card"><span class="pulse-dot"></span><div><strong>Trending now</strong><small>Updated daily</small></div></div>
+      </div>
+    </section>
+
+    <section class="category-strip" id="categories" aria-label="Popular categories">
+      <div class="category-heading"><p>Browse by category</p><a href="#shop">View all <span>→</span></a></div>
+      <div class="categories">
+        <button class="category active" data-category="All"><span class="category-icon">✦</span><strong>All finds</strong><small>Explore everything</small></button>
+        <button class="category" data-category="Tech"><span class="category-icon">⌁</span><strong>Tech</strong><small>Smart gadgets</small></button>
+        <button class="category" data-category="Home"><span class="category-icon">⌂</span><strong>Home</strong><small>Daily upgrades</small></button>
+        <button class="category" data-category="Beauty"><span class="category-icon">◇</span><strong>Beauty</strong><small>Glow essentials</small></button>
+        <button class="category" data-category="Lifestyle"><span class="category-icon">◒</span><strong>Lifestyle</strong><small>Life made better</small></button>
+      </div>
+    </section>
+
+    <section class="products-section" id="shop">
+      <div class="section-heading"><div><p class="eyebrow"><span></span> Fresh drops</p><h2>Trending this week</h2></div><div class="filter-tabs" aria-label="Product filters"><button class="active" data-category="All">All</button><button data-category="Tech">Tech</button><button data-category="Home">Home</button><button data-category="Beauty">Beauty</button></div></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="video-section" id="videos">
+      <div class="video-copy"><p class="eyebrow"><span></span> See it in action</p><h2>Worth the <em>hype.</em></h2><p>Quick looks at the products making waves right now.</p></div>
+      <div class="video-grid" id="videoGrid"></div>
+    </section>
+
+    <section class="newsletter"><div><p class="eyebrow light"><span></span> Stay ahead</p><h2>The next big find,<br>straight to you.</h2></div><form id="newsletterForm"><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Enter your email address" required><button type="submit">Join the hive <span>→</span></button></form></section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark">T</span><span>TrendHive</span></a><p>Smart finds. Fresh trends. Every week.</p><div><a href="/admin.html">Admin</a><a href="#shop">Products</a><a href="#videos">Videos</a></div><small>© 2026 TrendHive. Disclosure: links may earn an affiliate commission.</small></footer>
+  <script src="app.js"></script>
+</body>
+</html>
